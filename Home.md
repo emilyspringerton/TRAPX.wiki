@@ -175,3 +175,5 @@ Coherence matters more than speed.
 One-Line Summary
 
 TRAPX is a city that remembers what you do — and what you let happen.
+
+(c) 2026 Rock Boss Studios and The Danowski Group
